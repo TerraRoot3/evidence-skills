@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "question": "Among U.S. adults reporting current antihypertensive medication use, how does uncontrolled measured blood pressure differ by adult food security?",
+  "primary_cycle": "2021–2023",
+  "comparison_cycle": "2017–March 2020",
+  "survey_catalog": "https://wwwn.cdc.gov/nchs/nhanes/",
+  "search_query": "(\"food insecurity\" OR \"food security\") AND (hypertension OR \"blood pressure\") AND 2019:2025[dp] AND (41233982[pmid] OR 40323907[pmid] OR 41082188[pmid])",
+  "discovery_query": "(\"food insecurity\" OR \"food security\") AND (hypertension OR \"blood pressure\") AND (NHANES OR \"United States\") AND 2019:2025[dp]",
+  "anchor_pmids": ["41233982", "40323907", "41082188"],
+  "population": "Examined adults age 18 or older, excluding known pregnancy, with at least two paired oscillometric blood-pressure readings and complete exposure and medication status.",
+  "exposure": "Adult food security code FSDAD: high or marginal (1/2) versus low or very low (3/4).",
+  "primary_outcome": "Mean paired systolic pressure at least 130 mm Hg or mean paired diastolic pressure at least 80 mm Hg among current antihypertensive medication users.",
+  "estimand": "Difference in survey-weighted standardized probabilities (food insecure minus food secure), in percentage points.",
+  "adjustment": "Age bands 18–39, 40–64 and 65+, recorded sex and NHANES race and Hispanic origin categories.",
+  "design": "Separate survey cycles; MEC exam weights WTMEC2YR and WTMECPRP respectively; SDMVSTRA and SDMVPSU; stratified delete-one-PSU jackknife and t intervals.",
+  "sensitivity": ["140/90 outcome threshold", "at least one pair", "exactly three pairs", "full security vs low/very low", "education and poverty-income ratio in age 20+ complete cases", "demographic model on that same subsample"],
+  "scope": "Cross-sectional teaching analysis. Background articles are purposive anchors. The workflow demonstrates reproducibility and does not establish a causal effect or a systematic review."
+}

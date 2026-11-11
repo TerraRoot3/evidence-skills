@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "checks": [
+    "cohort counts and effect bounds",
+    "evidence anchors",
+    "reconstructed tables and manuscript",
+    "generated forest plot SHA-256"
+  ],
+  "strobe_review": {
+    "title_abstract": "draft present",
+    "background_objectives": "draft present",
+    "design_participants_variables_statistics": "draft present",
+    "participant_flow_and_results": "counts in analysis.json and manuscript",
+    "limitations": "draft present",
+    "funding_ethics_and_author_declarations": "researcher input required"
+  }
+}

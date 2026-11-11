@@ -1,0 +1,18 @@
+{
+  "2021–2023": {
+    "counts_exact_match": true,
+    "point_estimates_match_tolerance": 1e-07,
+    "primary_point_pp": 1.1817091232261685,
+    "jackknife_se_pp": 3.23887960534469,
+    "taylor_se_pp": 3.2328153943886306,
+    "se_relative_difference": 0.0018723174970914872
+  },
+  "2017–March 2020": {
+    "counts_exact_match": true,
+    "point_estimates_match_tolerance": 1e-07,
+    "primary_point_pp": 6.551395287128668,
+    "jackknife_se_pp": 4.024542956330845,
+    "taylor_se_pp": 4.021416041939854,
+    "se_relative_difference": 0.0007769613655315564
+  }
+}

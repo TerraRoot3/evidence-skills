@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "filename": "BPQ_L.xpt",
+      "size_bytes": 409680,
+      "xpt_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPQ_L.xpt",
+      "codebook_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPQ_L.htm",
+      "sha256": "0acde3af0526c375942fe0735e3bf69a0422bcbc606f98a478209d2f47baa4b5"
+    },
+    {
+      "filename": "BPXO_L.xpt",
+      "size_bytes": 696720,
+      "xpt_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.xpt",
+      "codebook_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.htm",
+      "sha256": "189aa9bed689d2c69cf8d780b01de85073276fea5694dd52cdf696229f9054a6"
+    },
+    {
+      "filename": "DEMO_L.xpt",
+      "size_bytes": 2582160,
+      "xpt_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt",
+      "codebook_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.htm",
+      "sha256": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23"
+    },
+    {
+      "filename": "FSQ_L.xpt",
+      "size_bytes": 3060080,
+      "xpt_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/FSQ_L.xpt",
+      "codebook_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/FSQ_L.htm",
+      "sha256": "3bbfe98f942378b61e78333959c7047e7ddc3df142d052098ccc13cc9797e491"
+    },
+    {
+      "filename": "P_BPQ.xpt",
+      "size_bytes": 899520,
+      "xpt_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BPQ.xpt",
+      "codebook_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BPQ.htm",
+      "sha256": "88af3557dd185cee2533c94c5302b361e89a54eb50754704f35d4e8120868c02"
+    },
+    {
+      "filename": "P_BPXO.xpt",
+      "size_bytes": 1039840,
+      "xpt_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BPXO.xpt",
+      "codebook_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_BPXO.htm",
+      "sha256": "5edbcb81e99fe8dad38deb8b642570278b200c525d88ffa29ae3ceb4dd38bde4"
+    },
+    {
+      "filename": "P_DEMO.xpt",
+      "size_bytes": 3614720,
+      "xpt_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DEMO.xpt",
+      "codebook_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DEMO.htm",
+      "sha256": "2e46c6c26bf77cd8989f64011ace12cbf42c0f3e03414eb59acc5328c8f87913"
+    },
+    {
+      "filename": "P_FSQ.xpt",
+      "size_bytes": 2493120,
+      "xpt_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_FSQ.xpt",
+      "codebook_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_FSQ.htm",
+      "sha256": "44f2470757eda74cf70aaf23b84a077805dad3f56f0f6c4d43b7463ceee04fbc"
+    }
+  ]
+}

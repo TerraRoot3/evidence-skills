@@ -1,0 +1,214 @@
+{
+  "discovery": {
+    "source": "PubMed E-utilities",
+    "query": "(\"food insecurity\" OR \"food security\") AND (hypertension OR \"blood pressure\") AND (NHANES OR \"United States\") AND 2019:2025[dp]",
+    "hits": 251,
+    "records": [
+      {
+        "pmid": "41510258",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41510258/",
+        "title": "Food insecurity impacts healthy lifestyle practices and medication adherence among persons with hypertension in Colombia and Jamaica: Findings from a cross-sectional study.",
+        "first_author": "Bennett",
+        "journal": "Research square",
+        "year": "2025",
+        "doi": "10.21203/rs.3.rs-8135598/v1",
+        "pmcid": "PMC12776470",
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41468111",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41468111/",
+        "title": "Feasibility of an Adaptive Food Insecurity Intervention for Patients with Uncontrolled Hypertension: A Pilot SMART.",
+        "first_author": "Palakshappa",
+        "journal": "Population health management",
+        "year": "2026",
+        "doi": "10.1177/19427891251405879",
+        "pmcid": "PMC13022785",
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41458808",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41458808/",
+        "title": "Innovative Data-Driven Approaches to Community Health and Prosperity: Lessons From the City of Lauderhill's Engagement and Improvement Strategy.",
+        "first_author": "Haffizulla",
+        "journal": "Cureus",
+        "year": "2025",
+        "doi": "10.7759/cureus.97800",
+        "pmcid": "PMC12742326",
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41449702",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41449702/",
+        "title": "Implementing nutrition policy, system and environmental change strategies in a rural food pantry to improve nutrition security: contextual factors and outcomes.",
+        "first_author": "Hermstad",
+        "journal": "Public health nutrition",
+        "year": "2025",
+        "doi": "10.1017/S1368980025101754",
+        "pmcid": "PMC12873487",
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41411477",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41411477/",
+        "title": "Perceived Barriers and Facilitators to Healthy Eating in Pregnant People With or at Risk for Hypertensive Disorders of Pregnancy.",
+        "first_author": "Shankara",
+        "journal": "Journal of nutrition education and behavior",
+        "year": "2026",
+        "doi": "10.1016/j.jneb.2025.11.004",
+        "pmcid": "PMC12716379",
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41381311",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41381311/",
+        "title": "Relationship between food insecurity and obesity-related comorbidities.",
+        "first_author": "Choi",
+        "journal": "Nutrition, metabolism, and cardiovascular diseases : NMCD",
+        "year": "2026",
+        "doi": "10.1016/j.numecd.2025.104435",
+        "pmcid": null,
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41343247",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41343247/",
+        "title": "Epidemiology of Kidney Disease in the United States: Highlights from the Centers for Disease Control and Prevention Kidney Disease Surveillance System.",
+        "first_author": "Bragg-Gresham",
+        "journal": "Clinical journal of the American Society of Nephrology : CJASN",
+        "year": "2026",
+        "doi": "10.2215/CJN.0000000867",
+        "pmcid": "PMC13217872",
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41341225",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41341225/",
+        "title": "The Delaware Food Farmacy: Integrating Medically Tailored Groceries and Community Health Workers into Chronic Disease Management.",
+        "first_author": "Axe",
+        "journal": "Delaware journal of public health",
+        "year": "2025",
+        "doi": "10.32481/djph.2025.11.05",
+        "pmcid": "PMC12671583",
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41338692",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41338692/",
+        "title": "Development and validation of a brief Nutrition Security Screener (NSS) for clinical and public health settings.",
+        "first_author": "Craig",
+        "journal": "The American journal of clinical nutrition",
+        "year": "2025",
+        "doi": "10.1016/j.ajcnut.2025.08.017",
+        "pmcid": "PMC12676013",
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41329657",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41329657/",
+        "title": "Unhealthy food consumption among 20-59 years old adults in Bangladesh: Findings from a nationally representative cross-sectional survey.",
+        "first_author": "Sharmin",
+        "journal": "PloS one",
+        "year": "2025",
+        "doi": "10.1371/journal.pone.0336984",
+        "pmcid": "PMC12671833",
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41327110",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41327110/",
+        "title": "Food insecurity, obesity, and lifestyle in Spanish food aid recipients.",
+        "first_author": "Blanca",
+        "journal": "BMC public health",
+        "year": "2025",
+        "doi": "10.1186/s12889-025-25670-0",
+        "pmcid": "PMC12777266",
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41210327",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41210327/",
+        "title": "Association of social determinants of health and their cumulative inequities with risk of hypertension: a population-based study.",
+        "first_author": "Shao",
+        "journal": "Frontiers in cardiovascular medicine",
+        "year": "2025",
+        "doi": "10.3389/fcvm.2025.1607604",
+        "pmcid": "PMC12592167",
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41138832",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41138832/",
+        "title": "Diet Quality, Food Insecurity, and Chronic Kidney Disease: Insights From the US National Health and Nutrition Examination Survey.",
+        "first_author": "Hamdan",
+        "journal": "Journal of renal nutrition : the official journal of the Council on Renal Nutrition of the National Kidney Foundation",
+        "year": "2026",
+        "doi": "10.1053/j.jrn.2025.10.004",
+        "pmcid": "PMC13629284",
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41136956",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41136956/",
+        "title": "Racial and ethnic disparities in childhood cardiovascular health: evidence of the role of social disadvantage from NHANES 2013-2018.",
+        "first_author": "Fields",
+        "journal": "BMC medicine",
+        "year": "2025",
+        "doi": "10.1186/s12916-025-04403-5",
+        "pmcid": "PMC12553186",
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41125420",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41125420/",
+        "title": "Exposure to sugar rationing in first 1000 days after conception and long term cardiovascular outcomes: natural experiment study.",
+        "first_author": "Zheng",
+        "journal": "BMJ (Clinical research ed.)",
+        "year": "2025",
+        "doi": "10.1136/bmj-2024-083890",
+        "pmcid": "PMC12542096",
+        "access": "abstract_available"
+      }
+    ]
+  },
+  "anchors": {
+    "source": "PubMed E-utilities",
+    "query": "41233982[pmid] OR 40323907[pmid] OR 41082188[pmid]",
+    "hits": 3,
+    "records": [
+      {
+        "pmid": "41233982",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41233982/",
+        "title": "Hypertension in Young Adults: Social Determinants of Prevalence, Awareness, Treatment, and Control.",
+        "first_author": "Alexander",
+        "journal": "American journal of hypertension",
+        "year": "2026",
+        "doi": "10.1093/ajh/hpaf203",
+        "pmcid": null,
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "41082188",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41082188/",
+        "title": "Food Insecurity Interventions to Improve Blood Pressure: The Healthy Food First Factorial Randomized Clinical Trial.",
+        "first_author": "Berkowitz",
+        "journal": "JAMA internal medicine",
+        "year": "2025",
+        "doi": "10.1001/jamainternmed.2025.5287",
+        "pmcid": "PMC12519410",
+        "access": "abstract_available"
+      },
+      {
+        "pmid": "40323907",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40323907/",
+        "title": "Food insecurity and hypertension prevalence, awareness, and control in the Eastern Caribbean Health Outcomes Research Network Study.",
+        "first_author": "Oladele",
+        "journal": "PLOS global public health",
+        "year": "2025",
+        "doi": "10.1371/journal.pgph.0003296",
+        "pmcid": "PMC12052096",
+        "access": "abstract_available"
+      }
+    ]
+  }
+}

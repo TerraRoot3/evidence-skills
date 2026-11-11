@@ -1,0 +1,41 @@
+cycle,food_security,characteristic,group_n,category_n,weighted_percent,ci_low_percent,ci_high_percent
+2021–2023,secure,age_18_39,4549,1169,34.31,30.78,37.84
+2021–2023,secure,age_40_64,4549,1777,41.34,38.21,44.46
+2021–2023,secure,age_65_plus,4549,1603,24.35,21.43,27.28
+2021–2023,secure,female,4549,2444,49.90,47.87,51.93
+2021–2023,secure,Mexican American,4549,257,6.22,2.34,10.10
+2021–2023,secure,Other Hispanic,4549,381,8.09,5.36,10.82
+2021–2023,secure,Non-Hispanic White,4549,2927,64.89,60.60,69.17
+2021–2023,secure,Non-Hispanic Black,4549,450,9.06,6.75,11.38
+2021–2023,secure,Non-Hispanic Asian,4549,273,6.61,4.12,9.09
+2021–2023,secure,Other or multiracial,4549,261,5.13,3.68,6.58
+2021–2023,insecure,age_18_39,1097,392,42.85,36.31,49.40
+2021–2023,insecure,age_40_64,1097,500,44.69,39.15,50.22
+2021–2023,insecure,age_65_plus,1097,205,12.46,10.65,14.27
+2021–2023,insecure,female,1097,644,56.20,53.64,58.76
+2021–2023,insecure,Mexican American,1097,132,11.15,5.61,16.68
+2021–2023,insecure,Other Hispanic,1097,179,15.36,10.69,20.03
+2021–2023,insecure,Non-Hispanic White,1097,425,43.41,38.18,48.63
+2021–2023,insecure,Non-Hispanic Black,1097,213,16.52,11.26,21.77
+2021–2023,insecure,Non-Hispanic Asian,1097,40,3.78,1.46,6.10
+2021–2023,insecure,Other or multiracial,1097,108,9.79,8.02,11.55
+2017–March 2020,secure,age_18_39,5784,1822,35.17,32.27,38.08
+2017–March 2020,secure,age_40_64,5784,2441,42.52,40.35,44.69
+2017–March 2020,secure,age_65_plus,5784,1521,22.30,19.26,25.35
+2017–March 2020,secure,female,5784,2896,50.60,48.71,52.48
+2017–March 2020,secure,Mexican American,5784,575,6.63,4.64,8.63
+2017–March 2020,secure,Other Hispanic,5784,502,6.02,4.73,7.30
+2017–March 2020,secure,Non-Hispanic White,5784,2238,67.93,62.82,73.05
+2017–March 2020,secure,Non-Hispanic Black,5784,1452,9.90,7.03,12.77
+2017–March 2020,secure,Non-Hispanic Asian,5784,758,5.79,3.88,7.70
+2017–March 2020,secure,Other or multiracial,5784,259,3.72,3.05,4.38
+2017–March 2020,insecure,age_18_39,1662,625,46.23,42.00,50.47
+2017–March 2020,insecure,age_40_64,1662,761,42.36,38.68,46.04
+2017–March 2020,insecure,age_65_plus,1662,276,11.41,8.63,14.20
+2017–March 2020,insecure,female,1662,847,52.30,49.62,54.97
+2017–March 2020,insecure,Mexican American,1662,268,15.06,9.73,20.38
+2017–March 2020,insecure,Other Hispanic,1662,235,12.94,9.72,16.16
+2017–March 2020,insecure,Non-Hispanic White,1662,443,46.23,39.50,52.95
+2017–March 2020,insecure,Non-Hispanic Black,1662,518,16.54,12.34,20.74
+2017–March 2020,insecure,Non-Hispanic Asian,1662,83,2.69,1.68,3.69
+2017–March 2020,insecure,Other or multiracial,1662,115,6.56,4.17,8.94
